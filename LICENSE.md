@@ -1,4 +1,4 @@
-# 
+# Profissional dydx trading bot ferramentas for Mac OS | Elite dydx trading bot ferramentas for PC Windows. Featuring análise de momento and estratégia de reversão à média — optimized for maximum performance.
 
 
 
